@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Schibsted+Grotesk:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"SEO by Marcelo Meneses","description":"Technical SEO, Core Web Vitals, on-page and local SEO for WordPress and WooCommerce websites.","areaServed":"Worldwide","address":{"@type":"PostalAddress","addressLocality":"Cagayan de Oro","addressCountry":"PH"},"founder":{"@type":"Person","name":"Marcelo Greg C. Meneses","jobTitle":"SEO Specialist","sameAs":["https://www.linkedin.com/in/menesesmg/","https://github.com/MenesesMG","https://www.behance.net/MenesesMG"]},"serviceType":["Technical SEO audit","On-page SEO","Core Web Vitals optimisation","Local SEO","Hacked site SEO recovery"]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"SEO by Marcelo Meneses","description":"Technical SEO, Core Web Vitals, on-page and local SEO for WordPress and WooCommerce websites.","areaServed":"Worldwide","address":{"@type":"PostalAddress","addressLocality":"Cagayan de Oro","addressCountry":"PH"},"founder":{"@type":"Person","name":"Marcelo Greg C. Meneses","jobTitle":"SEO Specialist","sameAs":["https://www.linkedin.com/in/menesesmg/"]},"serviceType":["Technical SEO audit","On-page SEO","Core Web Vitals optimisation","Local SEO","Hacked site SEO recovery"]}
 </script>
 <style>
   :root{
@@ -325,7 +325,7 @@
   .ring .bg{stroke:rgba(255,255,255,.12)}
   .ring .fg{stroke:var(--mint);stroke-linecap:round;stroke-dasharray:170;stroke-dashoffset:170;animation:fillring 2s var(--ease) .8s forwards}
   @keyframes fillring{to{stroke-dashoffset:var(--off)}}
-  .ring .v{font-family:"Schibsted Grotesk";font-weight:800;font-size:15px;margin-top:-44px;height:44px}
+  .ring{position:relative}.ring .v{position:absolute;left:0;right:0;top:0;height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:"Schibsted Grotesk";font-weight:800;font-size:16px;line-height:1}.ring .v small{font-size:9.5px;font-weight:600;color:rgba(255,255,255,.6);margin-top:2px;letter-spacing:.04em}
   .ring .k{font-size:11px;color:rgba(255,255,255,.6);margin-top:4px}
   .serp{margin-top:14px;border-radius:12px;background:#fff;color:#202124;padding:12px 14px;font-family:Arial,sans-serif}
   .serp .u{font-size:11.5px;color:#4d5156;display:flex;align-items:center;gap:6px}
@@ -377,6 +377,30 @@
   .serv-grid.three{grid-template-columns:repeat(3,1fr)}
   @media(max-width:980px){.serv-grid.three{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:680px){.serv-grid.three{grid-template-columns:1fr}}
+  .why-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+  .why{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+  .why:hover{transform:translateY(-4px);box-shadow:0 28px 44px -32px rgba(242,81,27,.45)}
+  .why .wi{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:20px;color:#fff;background:linear-gradient(140deg,#FF9A5E,#F2511B);box-shadow:0 12px 24px -10px var(--accent)}
+  .why h3{font-size:22px;margin:18px 0 8px}
+  .why p{color:var(--muted);font-size:15px}
+  @media(max-width:980px){.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:560px){.why-grid{grid-template-columns:1fr}}
+  .pk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+  .pk{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;display:flex;flex-direction:column;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+  .pk:hover{transform:translateY(-6px);box-shadow:0 30px 50px -32px rgba(242,81,27,.5)}
+  .pk-tag{align-self:flex-start;font-size:12px;font-weight:700;padding:6px 12px;border-radius:100px;background:var(--bone-2);border:1px solid var(--line);color:var(--ink-soft)}
+  .pk h3{font-family:"Schibsted Grotesk";font-weight:800;font-size:30px;margin:18px 0 8px}
+  .pk-d{color:var(--muted);font-size:15.5px}
+  .pk ul{list-style:none;padding:0;margin:20px 0 26px;flex:1}
+  .pk li{padding:9px 0 9px 28px;position:relative;border-top:1px dashed var(--line);font-size:15px}
+  .pk li::before{content:"✓";position:absolute;left:0;top:8px;color:var(--accent);font-weight:800}
+  .pk .btn{align-self:flex-start}
+  .pk-hot{background:linear-gradient(160deg,#1b1712,#0d0a08);color:#fff;border-color:transparent;box-shadow:0 30px 60px -28px rgba(242,81,27,.6)}
+  .pk-hot .pk-tag{background:var(--accent);border-color:var(--accent);color:#fff}
+  .pk-hot .pk-d{color:rgba(255,255,255,.65)}
+  .pk-hot li{border-color:rgba(255,255,255,.12)}
+  .pk-hot .btn{background:linear-gradient(180deg,var(--accent-soft),var(--accent))}
+  @media(max-width:900px){.pk-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -385,7 +409,7 @@
   ============================================================
   MARCELO MENESES — SEO SERVICES PAGE   ·   HOW TO EDIT
   ============================================================
-  Same design as the main portfolio (../index.html). Search for
+  Search for
   the "EDIT:" markers below:
     • Hero text ........... EDIT: HERO
     • Hero dashboard ...... EDIT: DASHBOARD (sample graphic only)
@@ -404,16 +428,16 @@
   <div class="nav-inner">
     <a href="#top" class="brand"><span class="dot"></span>Marcelo&nbsp;M.&nbsp;<span style="font-weight:500;color:var(--muted)">SEO</span></a>
     <div class="nav-links">
-      <a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a><a class="alt" href="../">Design portfolio ↗</a>
+      <a href="#work">Work</a><a href="#why">Why me</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#faq">FAQ</a>
     </div>
-    <a href="#contact" class="btn">Get a free audit <span class="arr">↗</span></a>
+    <a href="#contact" class="btn">Free SEO review <span class="arr">↗</span></a>
     <button class="menu-toggle" id="menuBtn" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg></button>
   </div>
 </nav>
 
 <div class="mobile-menu" id="mobileMenu">
   <button class="close" id="closeBtn" aria-label="Close">×</button>
-  <a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="../" style="font-size:22px;opacity:.7">Design portfolio ↗</a>
+  <a href="#work">Work</a><a href="#why">Why me</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
 </div>
 
 <!-- HERO -->
@@ -427,13 +451,13 @@
 <!-- EDIT: HERO -->
     <span class="pill"><span class="pulse"></span> Taking on new SEO clients</span>
     <h1>Get found.<br><span class="w2">Stay found.</span></h1>
-    <p class="hero-sub">I'm Marcelo — a technical SEO specialist for WordPress &amp; WooCommerce. I fix what's holding your site back in Google: slow pages, crawl errors, thin content, messy migrations and hacked-site spam. Then I build the foundations that keep you ranking.</p>
+    <p class="hero-sub">I'm Marcelo, a hands-on technical SEO specialist. I find what's stopping Google from showing your website to the people searching for you, and then I fix it myself. You won't get a 60-page report you have to hand to someone else.</p>
     <div class="hero-cta">
-      <a href="#contact" class="btn">Get a free mini-audit <span class="arr">↗</span></a>
-      <a href="#services" class="btn ghost">See what I do</a>
+      <a href="#contact" class="btn">Get your free SEO review <span class="arr">↗</span></a>
+      <a href="#work" class="btn ghost">See my 2026 work</a>
     </div>
     <div class="hstats">
-      <div class="it"><div class="n">400+</div><div class="l">WordPress sites supported</div></div>
+      <div class="it"><div class="n">400+</div><div class="l">Websites worked on</div></div>
       <div class="it"><div class="n">19</div><div class="l">SEO client sites in 2026</div></div>
       <div class="it"><div class="n">GMT+8</div><div class="l">Works with AU, US &amp; EU</div></div>
     </div>
@@ -460,9 +484,9 @@
         <div class="panel">
           <div class="ph"><b>Core Web Vitals</b><span>Mobile</span></div>
           <div class="vitals">
-            <div class="ring"><svg viewBox="0 0 64 64"><circle class="bg" cx="32" cy="32" r="27"/><circle class="fg" cx="32" cy="32" r="27" style="--off:12"/></svg><div class="v">1.8s</div><div class="k">LCP</div></div>
-            <div class="ring"><svg viewBox="0 0 64 64"><circle class="bg" cx="32" cy="32" r="27"/><circle class="fg" cx="32" cy="32" r="27" style="--off:20"/></svg><div class="v">120ms</div><div class="k">INP</div></div>
-            <div class="ring"><svg viewBox="0 0 64 64"><circle class="bg" cx="32" cy="32" r="27"/><circle class="fg" cx="32" cy="32" r="27" style="--off:8"/></svg><div class="v">0.02</div><div class="k">CLS</div></div>
+            <div class="ring"><svg viewBox="0 0 64 64"><circle class="bg" cx="32" cy="32" r="27"/><circle class="fg" cx="32" cy="32" r="27" style="--off:12"/></svg><div class="v">1.8<small>sec</small></div><div class="k">LCP</div></div>
+            <div class="ring"><svg viewBox="0 0 64 64"><circle class="bg" cx="32" cy="32" r="27"/><circle class="fg" cx="32" cy="32" r="27" style="--off:20"/></svg><div class="v">120<small>ms</small></div><div class="k">INP</div></div>
+            <div class="ring"><svg viewBox="0 0 64 64"><circle class="bg" cx="32" cy="32" r="27"/><circle class="fg" cx="32" cy="32" r="27" style="--off:8"/></svg><div class="v">0.02<small>score</small></div><div class="k">CLS</div></div>
           </div>
           <ul class="checks" style="margin-top:12px">
             <li><span class="ok">✓</span>XML sitemap submitted</li>
@@ -543,10 +567,24 @@
   </div>
 </section>
 
+<!-- WHY ME -->
+<section id="why" class="sec" style="padding-top:10px">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="idx">02 — Why me</span><h2>Why clients <span class="o">hire me</span></h2><p class="sub">Most SEO goes wrong in one of two ways: nobody actually makes the changes, or the changes break the site. I avoid both.</p></div>
+<!-- EDIT: WHY ME -->
+    <div class="why-grid stagger">
+      <div class="why"><span class="wi">✓</span><h3>I do the work</h3><p>I make the fixes on your site myself: redirects, metadata, schema, speed and content. You won't need a developer to translate my report.</p></div>
+      <div class="why"><span class="wi">⛨</span><h3>Nothing breaks</h3><p>I take a backup before every change, test on staging where possible and check the live site afterwards. I've worked on 400+ websites and I treat yours the same way.</p></div>
+      <div class="why"><span class="wi">✎</span><h3>Plain English</h3><p>You'll always know what I changed, why it matters and what happens next, without the jargon.</p></div>
+      <div class="why"><span class="wi">⚖</span><h3>Honest expectations</h3><p>I won't promise you #1 on Google. I'll tell you what's realistic, what I'll do and how we'll measure it.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ABOUT -->
 <section id="about" class="sec">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="idx">02 — Who I am</span><h2>About <span class="o">Me</span></h2></div>
+    <div class="sec-head reveal"><span class="idx">03 — Who I am</span><h2>About <span class="o">Me</span></h2></div>
 <!-- EDIT: ABOUT -->
     <div class="hi-grid">
       <div class="hi-photo reveal">
@@ -569,8 +607,6 @@
           <a href="#contact" class="btn">Let's talk SEO <span class="arr">↗</span></a>
           <div class="socials">
             <a class="li" href="https://www.linkedin.com/in/menesesmg/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0zM.5 8h4v13h-4V8zm7 0h3.8v1.8h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.97V21h-4V8z"/></svg></a>
-            <a class="gh" href="https://github.com/MenesesMG" target="_blank" rel="noopener" aria-label="GitHub"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-1.7c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg></a>
-            <a class="be" href="https://www.behance.net/MenesesMG" target="_blank" rel="noopener" aria-label="Behance"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8.2 8.6c.6 0 1.1.05 1.55.16.45.1.83.28 1.14.52.31.24.55.55.71.94.16.39.24.86.24 1.42 0 .6-.14 1.1-.41 1.5-.27.4-.68.73-1.22.98.74.21 1.29.58 1.66 1.11.37.53.55 1.17.55 1.92 0 .6-.12 1.13-.35 1.57-.23.44-.55.8-.94 1.08-.39.28-.84.49-1.34.62-.5.13-1.02.2-1.55.2H2V8.6h6.2zM7.85 13c.45 0 .82-.11 1.11-.32.29-.21.43-.56.43-1.03 0-.26-.05-.48-.14-.65a1 1 0 0 0-.39-.4 1.6 1.6 0 0 0-.56-.2 3.7 3.7 0 0 0-.66-.06H4.77V13h3.08zm.17 4.66c.25 0 .49-.02.71-.07.22-.05.42-.13.58-.25.16-.12.3-.28.39-.48.09-.2.14-.46.14-.77 0-.6-.17-1.03-.51-1.29-.34-.26-.79-.39-1.35-.39H4.77v3.24h3.25zM16.4 17.5c.37.36.91.54 1.6.54.5 0 .93-.13 1.29-.38.36-.25.58-.52.66-.8h2.3c-.37 1.14-.93 1.96-1.69 2.45-.76.49-1.68.74-2.76.74-.75 0-1.43-.12-2.03-.36a4.3 4.3 0 0 1-1.53-1.02 4.5 4.5 0 0 1-.97-1.58 5.8 5.8 0 0 1-.34-2.02c0-.71.12-1.37.35-1.98.23-.61.56-1.14.99-1.59.43-.45.94-.8 1.53-1.06.59-.26 1.25-.38 1.96-.38.8 0 1.5.15 2.09.46.59.31 1.08.72 1.46 1.24.38.52.65 1.11.82 1.78.17.67.23 1.37.18 2.11h-6.74c0 .73.25 1.32.62 1.68zM19.3 12.9c-.3-.32-.78-.49-1.4-.49-.41 0-.75.07-1.02.21-.27.14-.49.31-.65.51-.16.2-.27.42-.34.65-.07.23-.11.43-.12.6h4.18c-.06-.66-.29-1.16-.65-1.49zM14.6 9.4h5.22v1.27H14.6V9.4z"/></svg></a>
           </div>
         </div>
       </div>
@@ -581,7 +617,7 @@
 <!-- SERVICES -->
 <section id="services" class="sec">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="idx">03 — How I help</span><h2>SEO <span class="o">Services</span></h2></div>
+    <div class="sec-head reveal"><span class="idx">04 — How I help</span><h2>SEO <span class="o">Services</span></h2></div>
 <!-- EDIT: SERVICES -->
     <div class="serv-grid three stagger">
       <a href="#contact" class="serv s-orange">
@@ -618,6 +654,19 @@
   </div>
 </section>
 
+<!-- PACKAGES -->
+<section id="packages" class="sec" style="padding-top:10px">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="idx">05 — Ways to work together</span><h2>Packages</h2><p class="sub">Start small or hand it all over. Every project starts with a free review, so the quote is based on what your site actually needs.</p></div>
+<!-- EDIT: PACKAGES -->
+    <div class="pk-grid stagger">
+      <div class="pk"><span class="pk-tag">Start here</span><h3>SEO Audit</h3><p class="pk-d">A complete health check of your site with a prioritised action plan.</p><ul><li>Indexing, crawl &amp; sitemap review</li><li>Page-by-page titles, metas &amp; headings</li><li>Speed &amp; Core Web Vitals check</li><li>Schema &amp; local SEO review</li><li>Action plan ranked by impact</li></ul><a href="#contact" class="btn">Request an audit <span class="arr">↗</span></a></div>
+      <div class="pk pk-hot"><span class="pk-tag">Most popular</span><h3>Audit + Fix Sprint</h3><p class="pk-d">The audit, and then I implement the fixes myself.</p><ul><li>Everything in the SEO Audit</li><li>Technical fixes implemented &amp; verified</li><li>Metadata rewritten for key pages</li><li>Schema &amp; redirects set up</li><li>Before / after summary</li></ul><a href="#contact" class="btn">Start a sprint <span class="arr">↗</span></a></div>
+      <div class="pk"><span class="pk-tag">Ongoing</span><h3>Monthly SEO</h3><p class="pk-d">Steady, compounding improvements with a monthly report.</p><ul><li>Ongoing technical monitoring</li><li>On-page &amp; content optimisation</li><li>Internal linking &amp; new page SEO</li><li>Search Console &amp; GA4 tracking</li><li>Monthly plain-English report</li></ul><a href="#contact" class="btn">Talk monthly SEO <span class="arr">↗</span></a></div>
+    </div>
+  </div>
+</section>
+
 <!-- STATS -->
 <section class="sec" style="padding:20px 0 90px">
 <!-- EDIT: STATS -->
@@ -632,7 +681,7 @@
 <!-- PROCESS -->
 <section id="process" class="sec" style="padding-top:10px">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="idx">04 — How it works</span><h2>Process</h2></div>
+    <div class="sec-head reveal"><span class="idx">06 — How it works</span><h2>Process</h2></div>
 <!-- EDIT: PROCESS -->
     <div class="xp stagger">
       <div class="xp-row">
@@ -670,7 +719,7 @@
 <!-- TOOLBOX -->
 <section id="toolbox" class="sec" style="padding-top:10px">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="idx">05 — My stack</span><h2>Toolbox</h2></div>
+    <div class="sec-head reveal"><span class="idx">07 — My stack</span><h2>Toolbox</h2></div>
 <!-- EDIT: TOOLBOX -->
     <div class="stack-cols stagger">
       <div class="stack-card c-seo"><h4>SEO &amp; Research</h4><div class="chips"><span>Google Search Console</span><span>Rank Math</span><span>Yoast SEO</span><span>Screaming Frog</span><span>Ahrefs</span><span>Semrush</span><span>Google Business Profile</span><span>Schema.org / JSON-LD</span><span>Rich Results Test</span></div></div>
@@ -683,14 +732,14 @@
 <!-- FAQ -->
 <section id="faq" class="sec" style="padding-top:10px">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="idx">06 — Good questions</span><h2>FAQ</h2></div>
+    <div class="sec-head reveal"><span class="idx">08 — Good questions</span><h2>FAQ</h2></div>
 <!-- EDIT: FAQ (also update the FAQPage JSON-LD at the bottom if you change these) -->
     <div class="faq reveal">
       <details open><summary>How long until I see results? <span class="pm">+</span></summary><p>Technical fixes like indexing errors, speed and broken redirects can show up within weeks. Content and authority work usually takes three to six months to compound. I'll tell you honestly what to expect after the audit.</p></details>
       <details><summary>Do you guarantee first-page rankings? <span class="pm">+</span></summary><p>No — and be careful of anyone who does. Google decides rankings. What I guarantee is clear work, clear reporting, and fixes based on what Search Console and your analytics actually show.</p></details>
       <details><summary>Do you work on platforms other than WordPress? <span class="pm">+</span></summary><p>Yes. WordPress and WooCommerce are my home turf, but I also handle Shopify and most CMS platforms where I can edit templates, metadata and redirects.</p></details>
       <details><summary>My site was hacked and Google shows spam. Can you help? <span class="pm">+</span></summary><p>Yes. I clean the infection at the source, remove the spam URLs from Google's index, clear Search Console security issues and harden the site so it doesn't come back.</p></details>
-      <details><summary>What does the free mini-audit include? <span class="pm">+</span></summary><p>A short review of your site's indexing, speed, on-page basics and top technical issues, with a prioritised list of quick wins. No obligation.</p></details>
+      <details><summary>What does the free SEO review include? <span class="pm">+</span></summary><p>A short review of your site's indexing, speed, on-page basics and top technical issues, with a prioritised list of quick wins. No obligation.</p></details>
     </div>
   </div>
 </section>
@@ -699,18 +748,17 @@
 <footer id="contact">
 <!-- EDIT: CONTACT -->
   <div class="wrap cta">
-    <span class="idx">07 — Let's talk</span>
+    <span class="idx">09 — Let's talk</span>
     <h2>Let's get your site found.</h2>
-    <a class="em" href="mailto:marcelmenesess@gmail.com?subject=SEO%20mini-audit%20request">Request a free mini-audit ↗</a>
+    <p style="max-width:52ch;margin:18px auto 0;color:rgba(244,241,234,.72);font-size:18px">Send me your website address and what's not working. Within one business day I'll reply with the top three things I'd fix first, free and with no obligation.</p>
+    <a class="em" href="mailto:marcelmenesess@gmail.com?subject=SEO%20SEO review%20request">Get your free SEO review ↗</a>
     <p style="margin-top:14px;color:rgba(244,241,234,.55);font-size:15px">marcelmenesess@gmail.com</p>
   </div>
   <div class="wrap">
     <div class="foot-grid">
       <div><div class="brand" style="color:var(--bone);font-size:20px"><span class="dot"></span>Marcelo Meneses · SEO</div><p style="color:rgba(244,241,234,.5);font-size:14px;margin-top:8px">Cagayan de Oro, Philippines · Working worldwide</p></div>
       <div class="foot-links">
-        <a href="../">Design portfolio</a>
         <a href="https://www.linkedin.com/in/menesesmg/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/MenesesMG" target="_blank" rel="noopener">GitHub</a>
         <a href="mailto:marcelmenesess@gmail.com">Email</a>
       </div>
     </div>
@@ -728,7 +776,7 @@
 {"@type":"Question","name":"Do you guarantee first-page rankings?","acceptedAnswer":{"@type":"Answer","text":"No. Google decides rankings. What I guarantee is clear work, clear reporting, and fixes based on what Search Console and your analytics actually show."}},
 {"@type":"Question","name":"Do you work on platforms other than WordPress?","acceptedAnswer":{"@type":"Answer","text":"Yes. WordPress and WooCommerce are my home turf, but I also handle Shopify and most CMS platforms."}},
 {"@type":"Question","name":"My site was hacked and Google shows spam. Can you help?","acceptedAnswer":{"@type":"Answer","text":"Yes. I clean the infection at the source, remove spam URLs from Google's index, clear Search Console security issues and harden the site."}},
-{"@type":"Question","name":"What does the free mini-audit include?","acceptedAnswer":{"@type":"Answer","text":"A short review of your site's indexing, speed, on-page basics and top technical issues, with a prioritised list of quick wins."}}
+{"@type":"Question","name":"What does the free SEO review include?","acceptedAnswer":{"@type":"Answer","text":"A short review of your site's indexing, speed, on-page basics and top technical issues, with a prioritised list of quick wins."}}
 ]}
 </script>
 <script>
